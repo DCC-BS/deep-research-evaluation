@@ -73,6 +73,7 @@ uv run python -m eval.viewer
 | `gpt-researcher` (`@patched`, `@cfg`) | GPT-Researcher deep mode. `@patched` adds the code fixes from `build_overlay.py` |
 | `nvidia-dra` (`@lean`, `@cite`) | NVIDIA Deep Researcher via `nat run`, one container per task |
 | `research-agent` | Our own engine (`research_agent/`). The preset per task is set in `eval/candidates/research_agent.py` |
+| `bebbi-dr` (`@review`) | The production engine, [bebbi-deep-research](https://github.com/DCC-BS/bebbi-deep-research), run from a checkout in its own venv (variant `path`), same presets per task. `scripts/bebbi-dr-eval.sh` compares two checkouts on both sets |
 
 **Results** go to `results/<candidate>/<set>/` (git-ignored):
 

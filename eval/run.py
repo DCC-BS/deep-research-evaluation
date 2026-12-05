@@ -17,6 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 
 from eval.candidates.baselines import baseline_agent, baseline_nosearch
+from eval.candidates.bebbi_dr import bebbi_dr
 from eval.candidates.gpt_researcher import gpt_researcher
 from eval.candidates.nvidia_dra import nvidia_dra
 from eval.candidates.research_agent import research_agent
@@ -28,6 +29,7 @@ CANDIDATES = {
     "gpt-researcher": gpt_researcher,
     "nvidia-dra": nvidia_dra,
     "research-agent": research_agent,
+    "bebbi-dr": bebbi_dr,
 }
 _lock = threading.Lock()
 

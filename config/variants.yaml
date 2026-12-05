@@ -49,3 +49,8 @@ research-agent:
   # Smoke tests of the own agent (quick depth).
   smoke:
     depth: quick
+bebbi-dr:
+  # path: checkout of DCC-BS/bebbi-deep-research to run (default ../bebbi-deep-research), relative to this repo.
+  # A second checkout (e.g. a git worktree of a branch) runs side by side with main.
+  review:
+    path: ../bebbi-deep-research-review
