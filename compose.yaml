@@ -161,7 +161,7 @@ services:
 
   firecrawl-nuq-postgres:
     profiles: [search]
-    image: ghcr.io/firecrawl/nuq-postgres:latest@sha256:9b638af78d99873bc0ba2b57c9cbcd01df6ce96efeaa72d36cfbe0f76521e8fc
+    image: ghcr.io/firecrawl/nuq-postgres:latest@sha256:c2e33ff3b8d462800132cb4d9d00ea0069fb046784a85b471293931386b35fc5
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${FIRECRAWL_POSTGRES_PASSWORD}
